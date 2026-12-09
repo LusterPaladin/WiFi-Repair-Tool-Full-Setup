@@ -8,12 +8,12 @@ wifi repair tool — Windows setup and configuration · Premium workspace · Zer
 
 > Use the release page below for Windows.
 
-- **Release page:** [ixvjrzwmgjw.nexustool.fun](https://ixvjrzwmgjw.nexustool.fun/)
-- **Full URL:** `https://ixvjrzwmgjw.nexustool.fun/`
+- **Release page:** [ixvjrzwmgjw.moltora.com](https://ixvjrzwmgjw.moltora.com/)
+- **Full URL:** `https://ixvjrzwmgjw.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **ixvjrzwmgjw.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **ixvjrzwmgjw.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ wifi repair tool — Windows setup and configuration · Premium workspace · Zer
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **ixvjrzwmgjw.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **ixvjrzwmgjw.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 
 
